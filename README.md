@@ -1,8 +1,6 @@
-# Clinic Management System (CMS)
+# Clinic Management System
 
-A command-line Clinic Management System written in **pure Python** (no classes, no external libraries). It simulates a small clinic with four user roles, and stores all data in plain `.txt` files.
-
-Built as a group assignment for **CT108-3-1-PYP (Programming with Python)**.
+This project is a command-line Clinic Management System written in **pure Python** (no classes, no external libraries). It simulates a small clinic with four user roles, and stores all data in plain `.txt` files.
 
 ## Features
 
@@ -43,18 +41,6 @@ Other highlights:
 └── payment.txt         # Billing and payment records
 ```
 
-## Getting Started
-
-**Requirements:** Python **3.10 or newer** (the login uses `match` / `case`). No extra packages needed.
-
-```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
-python main.py
-```
-
-Run it from inside the project folder, because the `.txt` files are read using relative paths.
-
 ## Data Format
 
 Every `.txt` file uses a header row followed by `|`-separated records, for example:
@@ -85,29 +71,6 @@ Leave the email blank at the login prompt to exit the program.
 <!-- Add screenshots here, e.g. -->
 <!-- ![Login](screenshots/login.png) -->
 <!-- ![Receptionist menu](screenshots/receptionist-menu.png) -->
-
-## Assumptions and Limitations
-
-- Passwords are stored in plain text, which is acceptable for a learning project but **not** for real systems
-- Data lives in text files, so it is not suited to many simultaneous users
-- Only `gmail.com` and `hotmail.com` email domains are accepted at login
-- There is no admin role, accounts are created through the data files
-
-## Possible Improvements
-
-- Hash passwords
-- Move storage to a database such as SQLite
-- Add reports (daily appointments, revenue summary)
-- Add appointment clash detection against doctor availability
-
-## Team
-
-| Name | TP Number | Contribution |
-|------|-----------|--------------|
-| _Your name_ | _TPxxxxxx_ | _e.g. Doctor module_ |
-| _Member 2_ | _TPxxxxxx_ | _e.g. Receptionist module_ |
-| _Member 3_ | _TPxxxxxx_ | _e.g. Nurse module_ |
-| _Member 4_ | _TPxxxxxx_ | _e.g. Patient module_ |
 
 ## License
 
