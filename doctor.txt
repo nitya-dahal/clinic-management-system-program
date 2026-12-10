@@ -1,0 +1,3 @@
+id|name|phone
+D001|James Nguyen|012-3456789
+D002|Samantha Choi|013-4567890

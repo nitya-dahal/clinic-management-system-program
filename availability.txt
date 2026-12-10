@@ -1,0 +1,2 @@
+doctor_id|date|time
+D001|07-08-2025|15:30
